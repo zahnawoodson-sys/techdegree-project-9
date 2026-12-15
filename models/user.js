@@ -49,6 +49,7 @@ module.exports = (sequelize, DataTypes) => {
       validate: {
         notNull: { msg: 'An email address is required' },
         notEmpty: { msg: 'Please provide an email address' },
+        isEmail: { msg: 'Please provide a valid email address' },
       },
     },
       // The password is required, but I'll make sure it's hashed
@@ -59,7 +60,6 @@ module.exports = (sequelize, DataTypes) => {
       validate: {
         notNull: { msg: 'A password is required' },
         notEmpty: { msg: 'Please provide a password' },
-        isEmail: { msg: 'Please provide a valid email address' },
       },
     },
   }, {
